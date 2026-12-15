@@ -12,7 +12,6 @@
 
 - 快速使用自动化：[阅读 使用](#使用)
 - 私有化部署自动化：[见 workflows](./workflows/README.md)
-- 除上诉两种之外，如您喜欢也可以自定义脚本：[npm juejin-helper](https://www.npmjs.com/package/juejin-helper)
 
 ## 使用
 
